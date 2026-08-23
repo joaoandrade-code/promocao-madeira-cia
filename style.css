@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #e8dfd5;
+    color: #33251c;
+}
+
+.caixa {
+    width: 420px;
+    max-width: 85%;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: white;
+    border-top: 8px solid #754c2e;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #999;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 5px;
+    color: #754c2e;
+}
+
+.promocao {
+    text-align: center;
+    margin-top: 0;
+    color: #777;
+}
+
+.descontos {
+    padding: 10px;
+    margin: 20px 0;
+    background-color: #f3ede7;
+    text-align: center;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 22px;
+    border: none;
+    border-radius: 4px;
+    background-color: #754c2e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #593820;
+}
+
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #e4f3e4;
+    border-left: 5px solid #3f7d44;
+    line-height: 1.6;
+}
